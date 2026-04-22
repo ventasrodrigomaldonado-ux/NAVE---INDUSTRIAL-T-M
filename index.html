@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NAVE INDUSTRIAL | IRAPUATO GUANAJUATO</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>   
+
+body{
+margin:0;
+font-family:'Montserrat',sans-serif;
+background:#0a0a0a;
+color:#eaeaea;
+overflow-x:hidden;
+}
+
+body::before{
+content:"";
+position:fixed;
+width:100%;
+height:100%;
+background:
+radial-gradient(circle at 20% 30%, rgba(255,255,255,0.03), transparent 40%),
+radial-gradient(circle at 80% 70%, rgba(255,255,255,0.02), transparent 40%);
+z-index:-1;
+}
+
+header{
+text-align:center;
+padding:90px 20px;
+border-bottom:1px solid #c9a24a;
+}
+
+h1{
+font-family:'Playfair Display';
+font-size:44px;
+color:#d4af37;
+margin-bottom:10px;
+}
+
+.sub{
+color:#aaa;
+letter-spacing:2px;
+}
+
+.hero-text{
+max-width:700px;
+margin:20px auto;
+color:#ccc;
+line-height:1.7;
+}
+
+.price{
+font-size:30px;
+color:#d4af37;
+margin-top:20px;
+}
+
+.btn{
+background:#d4af37;
+color:#000;
+padding:15px 35px;
+border-radius:30px;
+text-decoration:none;
+font-weight:600;
+display:inline-block;
+margin-top:25px;
+}
+
+.section{
+padding:70px 20px;
+max-width:1100px;
+margin:auto;
+}
+
+.section h2{
+font-family:'Playfair Display';
+color:#d4af37;
+}
+
+.divider{
+width:80px;
+height:2px;
+background:#d4af37;
+margin:15px 0 30px 0;
+}
+
+.card{
+background:#111;
+padding:25px;
+border-radius:12px;
+border:1px solid rgba(212,175,55,0.2);
+}
+
+.card p{
+line-height:1.8;
+color:#ccc;
+}
+
+.section img{
+width:100%;
+border-radius:12px;
+margin-bottom:20px;
+transition:0.3s;
+}
+
+.section img:hover{
+transform:scale(1.02);
+}
+
+.invest{
+background:#111;
+padding:40px;
+border-radius:12px;
+text-align:center;
+border:1px solid rgba(212,175,55,0.2);
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:#fff;
+padding:15px 20px;
+border-radius:50px;
+text-decoration:none;
+font-weight:600;
+}
+
+footer{
+text-align:center;
+padding:40px;
+border-top:1px solid #c9a24a;
+color:#aaa;
+}
+
+/* HERO CON IMAGEN */
+.hero{
+position:relative;
+height:100vh;
+background:url('t8.jpg') center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+}
+
+/* CAPA OSCURA */
+.overlay{
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.55);
+top:0;
+left:0;
+}
+
+/* CONTENIDO */
+.hero-content{
+position:relative;
+z-index:2;
+max-width:700px;
+padding:20px;
+}
+
+/* LOGO */
+.logo{
+width:220px;
+margin-bottom:20px;
+filter:drop-shadow(0 0 15px rgba(212,175,55,0.4));
+}
+
+/* TEXTO */
+.hero h1{
+font-family:'Playfair Display';
+font-size:48px;
+color:#d4af37;
+}
+
+.sub{
+color:#ccc;
+letter-spacing:2px;
+}
+
+.hero-text{
+color:#ddd;
+line-height:1.7;
+margin:20px 0;
+}
+
+/* BOTÓN */
+.btn{
+background:#d4af37;
+color:#000;
+padding:15px 35px;
+border-radius:30px;
+text-decoration:none;
+font-weight:600;
+display:inline-block;
+margin-top:20px;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+/* RESPONSIVE */
+@media (max-width:768px){
+.hero h1{
+font-size:32px;
+}
+
+.logo{
+width:160px;
+}
+}
+
+.logo{
+width:220px;
+display:block;
+margin:0 auto 20px auto;
+}
+
+@media (max-width:768px){
+.hero h1{
+font-size:32px;
+}
+
+.logo{
+width:160px;
+}
+}
+
+/* LOGO PRO */
+.logo{
+width:220px;
+display:block;
+margin:0 auto 25px auto;
+filter:drop-shadow(0 0 10px rgba(212,175,55,0.3));
+transition:0.3s;
+}
+
+.logo:hover{
+transform:scale(1.05);
+}
+
+/* BOTÓN FLOTANTE */
+.info-btn{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#d4af37;
+color:#000;
+padding:16px 24px;
+border-radius:50px;
+text-decoration:none;
+font-weight:600;
+box-shadow:0 0 15px rgba(212,175,55,0.4);
+transition:0.3s;
+z-index:9999;
+display:block;
+}
+
+.info-btn:hover{
+transform:scale(1.08);
+}
+
+.music-btn{
+position:absolute;
+top:20px;
+right:20px;
+background:rgba(0,0,0,0.6);
+color:#d4af37;
+border:1px solid #d4af37;
+padding:10px 18px;
+border-radius:25px;
+font-size:13px;
+cursor:pointer;
+z-index:9999;
+transition:0.3s;
+backdrop-filter:blur(5px);
+}
+
+.music-btn:hover{
+background:#d4af37;
+color:#000;
+}
+
+</style>
+</head>
+
+<body>
+
+<header class="hero">
+
+<div class="overlay"></div>
+
+<button class="music-btn" onclick="toggleMusic()">
+🎧 Activar sonido
+</button>
+
+<div class="hero-content">
+    <img src="logo.png" class="logo">
+
+    <h1>NAVE INDUSTRIAL EN VENTA</h1>
+    <p class="sub">PRECIO MUY POR DEBAJO DE SU VALOR AVALUO</p>
+
+    <p class="hero-text">
+    GRAN OPORTUNIDAD DE INVERSION EN IRAPUATO GUANAJUATO</p>
+    <p class="hero-text">
+    En venta Nave Industrial en Irapuato ,Guanajuato,México, ideal para tu empresa o proyecto logístico    
+    </p>
+    </p>
+
+    <div class="price">$6,500,000 MXN / VALOR AVALUO $ 9,000,000 MXN</div>
+   
+    <a class="btn" href="https://wa.me/523221340289?text=Hola,%20quiero%20información%20de%20la%20nave%20en%20Irapuato" target="_blank">
+    Agendar Cita
+    </a>
+</div>
+
+</header>
+
+
+<!-- HEADLINE -->
+<div class="section invest">
+<h2>La diferencia no es un descuento…
+es capital ganado desde la compra.</h2>
+<p>
+1731.21 m² - 10 MTS DE ALTURA
+</p>
+</div>
+
+
+<!-- UBICACIÓN -->
+<div class="section">
+<h2>📍 Ubicación que genera dinero</h2>
+<div class="divider"></div>
+SOBRE AVENIDA, A CALLES DE LA CARRETERA
+<img src="ubicacion.jpg">
+
+<div class="card">
+<p>
+Carretera Federal IRAPUATO - SALAMANCA — 5 min<br>
+A 5 min DE ZONA INDUSTRIAL<br>
+A 20 min DEL CENTRO DE IARAPUATO APROX.<br><br>
+
+Plusvalía estimada: 15% anual<br><br>
+
+Invertir en una nave industrial en Irapuato, particularmente cerca de ejes viales importantes como Av. Las Rosas, es generalmente atractivo debido a la alta plusvalía y conectividad logística en la zona.<br>
+Compras conectividad + flujo + crecimiento real.
+<p>
+. Irapuato es un punto estratégico industrial en Guanajuato con constante crecimiento, aunque la rentabilidad final depende de las características específicas del inmueble. <br><br>
+
+Aviso: Este análisis se basa en tendencias generales de la zona y no constituye una recomendación financiera personalizada.<br><br>
+
+Factores a considerar para tu inversión:<br>
+- Ubicación Estratégica: Irapuato cuenta con buena conectividad logística, lo cual es ideal para bodegas o naves industriales.<br>
+Zona en Crecimiento: La zona cercana al cuarto cinturón vial y avenidas principales está experimentando un desarrollo constante, lo que augura un alto potencial de plusvalía.<br>
+Seguridad: Se menciona una mayor presencia de la policía estatal y municipal en áreas industriales.<br>
+Infraestructura: Asegúrate de que la nave cuente con todos los servicios necesarios, tales como agua, luz y accesos adecuados<br><br>
+
+Infraestructura:<br>
+✔ Oficina<br>
+✔ Almacén<br>
+✔ Àrea y patio de maniobras<br>
+✔ Andén para tràilers<br>
+✔ Capacidad para carga en piso<br>
+✔ Caseta de vigilancia<br>
+✔ Cisterna<br>
+✔ Alumbrado<br>
+✔ Totalmente bardeado<br>
+✔ Porton De Acceso<br>
+✔ 7 baños para trabajadores + 1 en oficina<br>
+✔ Instalaciones eléctricas : Bifasica y Trifásica.<br>
+✔ Estacionamientos: 2<br>
+✔ Uso de suelo: Industrial<br><br>
+
+</p>
+</div>
+</div>
+
+<!-- Colonia Arteaga -->
+<div class="section">
+<h2>Sobre Av. de las Rosas</h2>
+<div class="divider"></div>
+
+<img src="vista-aerea.jpg">
+
+
+<!-- CARACTERÍSTICAS -->
+<div class="section">
+<h2>Acceso Controlado</h2>
+<div class="divider"></div>
+
+<img src="acceso.jpg">
+
+
+
+<!-- PROYECTO -->
+<div class="section">
+<h2>🌎 Aquí es donde está el negocio</h2>
+<div class="divider"></div>
+
+<img src="proyecto.jpg">
+
+
+<!-- INVERSIÓN -->
+<div class="section invest">
+<h2>Oportunidad financiera</h2>
+<p>
+Precio actual: $6,500,000 MXN/m²<br>
+Valor estimado: $9,000,000 MXN/m²<br><br>
+
+✔ Margen desde la compra<br>
+✔ Alto potencial de valorización
+</p>
+</div>
+
+<!-- GALERÍA -->
+<div class="section">
+<h2>📸 Galería de la Nave</h2>
+<div class="divider"></div>
+
+<!-- AREAS -->
+<h3 style="color:#d4af37; margin-bottom:15px;">🌴 Terreno</h3>
+<div class="gallery">
+<img src="t1.jpg">
+<img src="t2.jpg">
+<img src="t3.jpg">
+<img src="t4.jpg">
+<img src="t5.jpg">
+<img src="t6.jpg">
+<img src="t7.jpg">
+<img src="t8.jpg"></div>
+
+</div>
+
+<div style="display: flex; justify-content: center;">
+  <a class="btn" href="https://wa.me/523221340289?text=Hola,%20quiero%20información%20de%20la%20nave%20en%20Irapuato" target="_blank">
+    Contactar ahora
+  </a>
+</div>
+
+
+<footer>
+Torrez & Maldonado Real Estate<br>
+Rodrigo Maldonado<br>
+ventas.rodrigomaldonado@gmail.com<br>
++52 322 134 0289
+</footer>
+
+
+<a class="info-btn" href="https://forms.gle/W92MVkhbpmREGUeN6" target="_blank">
+Solicitar información
+</a>
+
+<audio id="bg-music" loop>
+<source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+let isPlaying = false;
+const audio = document.getElementById("bg-music");
+
+function toggleMusic(){
+if(!isPlaying){
+audio.play();
+isPlaying = true;
+document.querySelector(".music-btn").innerText = "🔊 Sonido activo";
+}else{
+audio.pause();
+isPlaying = false;
+document.querySelector(".music-btn").innerText = "🎧 Activar sonido";
+}
+}
+</script>
+
+</body>
+</html>
